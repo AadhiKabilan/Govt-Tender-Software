@@ -1,0 +1,64 @@
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+gemini api.txt
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+.claude/
+
+# Dependencies and Caches
+node_modules/
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.npm/
+.eslintcache
+
+# Build Outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+*.env.*
+!*.env.example
+
+# Logs
+*.log
+logs/
+backend/server.log
+
+# Database and Data Files (SQLite, Chroma DB)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+backend/data/chroma/
+
+# Scraped / Downloaded Documents & Temp files
+backend/documents/
+backend/uploads/
+backend/gem_debug_screenshot.png

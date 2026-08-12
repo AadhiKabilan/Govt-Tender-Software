@@ -1,0 +1,45 @@
+# Core framework
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-multipart==0.0.12
+
+# Database
+SQLAlchemy==2.0.36
+
+# Config & validation
+pydantic==2.9.2
+pydantic-settings==2.6.1
+
+# Scraping
+playwright==1.49.0
+httpx==0.28.0
+
+# AI / Embeddings
+requests==2.32.3
+sentence-transformers==3.3.1
+chromadb==0.6.3
+
+# File parsing
+openpyxl==3.1.5
+pypdf==5.1.0
+xlsxwriter==3.2.0
+
+# Scheduling
+apscheduler==3.10.4
+
+# Notifications
+plyer==2.1.0
+
+# Utilities
+python-dotenv==1.0.1
+structlog==24.4.0
+
+# Security & Crypto
+passlib==1.7.4
+bcrypt==4.2.1
+
+# Web Scraping Utilities
+beautifulsoup4==4.12.3
+
+# PDF parsing for manufacturer import
+pdfplumber==0.11.0
